@@ -1,6 +1,6 @@
 # Engineering Intelligence Rules
 
-These workspace rules govern all engineering work inside `Universal-Engineering-Intelligence`.
+These workspace rules govern all engineering work inside `Engineering-Intelligence`.
 
 ## Core Operating Principle
 
