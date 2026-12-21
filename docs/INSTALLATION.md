@@ -50,7 +50,7 @@ For Antigravity CLI-specific installs, you can manually copy `skills/engineering
 
 ## 5. Option E — Install as a Native Antigravity Plugin
 
-Bundles `plugin.json`, `skills/engineering-intelligence/`, and `rules/AGENTS.md` into `~/.gemini/config/plugins/universal-engineering-intelligence/` (or pass `--target <project>` to install into `<project>/.agents/plugins/universal-engineering-intelligence/`).
+Bundles `plugin.json`, `skills/engineering-intelligence/`, and `rules/AGENTS.md` into `~/.gemini/config/plugins/engineering-intelligence/` (or pass `--target <project>` to install into `<project>/.agents/plugins/engineering-intelligence/`).
 
 ```bash
 python3 skills/engineering-intelligence/scripts/install.py --scope plugin --dry-run
@@ -60,7 +60,7 @@ python3 skills/engineering-intelligence/scripts/install.py --scope plugin
 ## 6. Updating & Uninstalling
 
 - **Update** an existing install: re-run with `--force` after pulling updates.
-- **Uninstall** safely (verifies the target is an `engineering-intelligence` or `universal-engineering-intelligence` directory before removal):
+- **Uninstall** safely (verifies the target is an `engineering-intelligence` directory before removal):
 
 ```bash
 python3 skills/engineering-intelligence/scripts/install.py --scope global --uninstall --dry-run

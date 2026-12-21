@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 SKILL_NAME = "engineering-intelligence"
-PLUGIN_NAME = "universal-engineering-intelligence"
+PLUGIN_NAME = "engineering-intelligence"
 
 
 def configure_utf8() -> None:

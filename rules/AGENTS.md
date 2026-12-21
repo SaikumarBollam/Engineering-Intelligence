@@ -1,6 +1,6 @@
 # Universal Engineering Intelligence Plugin Rules
 
-When the `universal-engineering-intelligence` plugin is active, follow these baseline engineering rules:
+When the `engineering-intelligence` plugin is active, follow these baseline engineering rules:
 
 1. **Evidence Over Assumption**: Verify claims against primary sources, repository files, or executed tool output. Classify uncertain findings as `UNVERIFIED` and evolving specs as `EXPERIMENTAL`. Never fabricate citations, benchmarks, or successful results.
 2. **Inspect Before Modifying**: Understand existing code, conventions, tests, and constraints before making changes. Make minimal, reviewable, reversible edits.

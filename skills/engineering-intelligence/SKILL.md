@@ -14,7 +14,7 @@ compatibility: >-
   Google Antigravity and Open Agent Skills compatible agents. Bundled scripts
   require Python 3.10+ (standard library only, zero third-party dependencies).
 metadata:
-  author: universal-engineering-intelligence
+  author: engineering-intelligence
   version: "1.0.0"
   research_baseline: "2026-12-20"
   standard: "agentskills-1.0"

@@ -230,7 +230,7 @@ def suite_6_installer(runner: SuiteRunner) -> None:
 
         # Plugin install using --target override
         r_pl = run_script("install.py", ["--scope", "plugin", "--target", str(tmp)])
-        pl_dest = tmp / ".agents" / "plugins" / "universal-engineering-intelligence"
+        pl_dest = tmp / ".agents" / "plugins" / "engineering-intelligence"
         runner.check(s, "plugin_install_ok", (
             r_pl.returncode == 0
             and (pl_dest / "plugin.json").is_file()
