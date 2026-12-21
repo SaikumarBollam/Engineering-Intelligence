@@ -1,4 +1,4 @@
-# Universal Engineering Intelligence
+# Engineering Intelligence
 
 A reusable, evidence-backed, progressive-disclosure **Agent Skill** and **Antigravity Plugin** for researching, architecting, developing, debugging, safely executing, and optimizing real-world software and AI systems.
 
