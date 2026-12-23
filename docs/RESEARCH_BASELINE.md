@@ -1,5 +1,7 @@
 # Research Baseline — December 20, 2026
 
+> **Point-in-time snapshot:** This document records claims made for the 2026-12-20 baseline; it is not a live compatibility or release-status feed. Before relying on a version, API, standard revision, platform limit, licensing statement, or maturity label, re-check the linked primary source and record the new verification date. Items without a fresh primary-source check must be treated as unverified for the current task.
+
 This dossier records the verified technical baseline used to design **Universal Engineering Intelligence** (`v1.0.0`). Every entry reflects authoritative primary documentation, technical standards, or official release guidance verified on **`2026-12-20`**. Unverified or rapidly evolving capabilities are explicitly tagged `UNVERIFIED` or `EXPERIMENTAL`.
 
 ## 1. Source Categories Consulted
