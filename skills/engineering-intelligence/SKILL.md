@@ -40,6 +40,8 @@ Select the primary operating mode (and secondary modes only when needed), then r
 | Bugs, crashes, test failures, failed deployments, security root cause | **Debugging** | [workflows/debugging-intelligence.md](./workflows/debugging-intelligence.md) |
 | Shell commands, installs, migrations, deploys, PRs, multi-step workflows | **Execution** | [workflows/execution-intelligence.md](./workflows/execution-intelligence.md) |
 | Latency, memory, CPU, GPU, DB queries, concurrency, cost, throughput | **Optimization** | [workflows/optimization-intelligence.md](./workflows/optimization-intelligence.md) |
+| LLM serving, retrieval, agents, GPU workloads, inference reliability and performance | **AI Systems** | [workflows/ai-systems-intelligence.md](./workflows/ai-systems-intelligence.md) |
+| Test strategy, agent/model evaluation, regression, quality and release decisions | **Evaluation** | [workflows/evaluation-intelligence.md](./workflows/evaluation-intelligence.md) |
 
 ## 2. Progressive Disclosure Index
 
