@@ -2,7 +2,7 @@
 
 Use this workflow when investigating an unfamiliar technology, validating a technical or business idea, surveying a GitHub repository, or comparing architectural/tooling options.
 
-Load [evidence-protocol.md](../references/evidence-protocol.md) and [tool-selection.md](../references/tool-selection.md) when producing consequential recommendations. Use [research-report.md](../assets/templates/research-report.md) for the deliverable.
+Load [evidence-protocol.md](../references/evidence-protocol.md) and [tool-selection.md](../references/tool-selection.md) when producing consequential recommendations. Use [research-report.md](../assets/templates/research-report.md) for the deliverable and [technology-comparison.md](../assets/templates/technology-comparison.md) when choosing among tools or platforms.
 
 ## 10-Step Procedure
 
@@ -16,6 +16,10 @@ Load [evidence-protocol.md](../references/evidence-protocol.md) and [tool-select
 8. **Surface limitations and contradictions**: Document `DISPUTED` points, vendor marketing claims lacking independent benchmarks, and `EXPERIMENTAL` features.
 9. **Produce evidence-backed conclusions**: Classify every key finding (`VERIFIED`, `CORROBORATED`, `DISPUTED`, `UNVERIFIED`, `EXPERIMENTAL`) with source, release/publication date, verification date, confidence, and limitations.
 10. **Recommend the most defensible approach**: Choose the option best supported by evidence—**do not confuse popularity (stars, hype) with technical superiority**. Include concrete next steps and reversal criteria.
+
+## Comparison discipline
+
+Compare candidates against an established baseline and explicit workload/constraints. Separate documented capabilities from measured behavior. Do not create numeric scores unless weights, evidence, and scoring rules are explicit. Mark unavailable or conflicting evidence as EVIDENCE INCONCLUSIVE.
 
 ## Anti-Patterns to Avoid
 
