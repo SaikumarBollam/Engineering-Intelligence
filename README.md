@@ -33,6 +33,8 @@ Only the files needed for the active task are loaded into context, preserving th
 | **Debugging** | Reproduction, competing hypotheses, minimal fix, regression test, RCA | [debugging-intelligence.md](./skills/engineering-intelligence/workflows/debugging-intelligence.md) |
 | **Execution** | Risk-tiered commands, secret redaction, Tier 3 approval gates, verification | [execution-intelligence.md](./skills/engineering-intelligence/workflows/execution-intelligence.md) |
 | **Optimization** | Baseline profiling, isolated tuning, before/after benchmarks | [optimization-intelligence.md](./skills/engineering-intelligence/workflows/optimization-intelligence.md) |
+| **AI Systems** | LLM serving, RAG/agent systems, GPU workloads, inference reliability and performance | [ai-systems-intelligence.md](./skills/engineering-intelligence/workflows/ai-systems-intelligence.md) |
+| **Evaluation** | Test strategy, agent/model evaluation, regression, quality and release decisions | [evaluation-intelligence.md](./skills/engineering-intelligence/workflows/evaluation-intelligence.md) |
 
 ## Repository Layout
 
@@ -45,7 +47,8 @@ Only the files needed for the active task are loaded into context, preserving th
 ├── rules/AGENTS.md                             # Plugin-scoped engineering rules
 ├── docs/
 │   ├── INSTALLATION.md                         # All installation scopes & verification
-│   └── RESEARCH_BASELINE.md                    # Dec 20, 2026 standards & tech matrix
+│   ├── RESEARCH_BASELINE.md                    # Point-in-time standards & tech matrix
+│   └── LIVE_EVALUATION_PROTOCOL.md              # Separate live-agent evaluation method
 ├── evals/
 │   ├── README.md                               # Deterministic evals & live-evaluation boundary
 │   ├── scenarios.json                          # 12 structured evaluation scenarios
