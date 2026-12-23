@@ -63,6 +63,10 @@ Only the files needed for the active task are loaded into context, preserving th
     └── scripts/                                # 5 stdlib-only Python CLI utilities
 ```
 
+### Engineering knowledge layer
+
+The skill uses a knowledge map to route tasks to modular references covering architecture and design patterns, distributed systems, system design and capacity, databases and storage, backend/API engineering, concurrency and performance, observability and operations, and formal standards. It also includes reusable system-design and technology-comparison specifications. Only task-relevant modules should be loaded.
+
 ## Quick Install
 
 See [docs/INSTALLATION.md](./docs/INSTALLATION.md) for all scopes (`workspace`, `global`, `agents-global`, `plugin`, and CLI).
