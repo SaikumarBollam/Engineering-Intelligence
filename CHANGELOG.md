@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Modular engineering knowledge layer based on the expanded engineering specification: architecture/design, distributed systems, system design/scalability, data/storage, backend/API, concurrency/performance, observability/operations, and standards applicability.
+- Knowledge map for task-to-reference routing and domain dependencies.
+- System design specification and technology comparison templates.
+- Architecture and research workflow integration for structured technical specifications and evidence-based technology decisions.
+
+
+### Added
 - **AI Systems workflow** covering workload characterization, inference-path analysis, reproducible GPU/LLM benchmarks, bottleneck diagnosis, distributed failure behavior, and AI-specific security.
 - **Evaluation workflow** separating deterministic, integration, end-to-end, model-assisted, human, and production-monitoring evaluation layers.
 - **Live Agent Evaluation Protocol** with version pinning, adversarial task coverage, scoring rubric, result states, and limitations.
