@@ -45,39 +45,49 @@ Select the primary operating mode (and secondary modes only when needed), then r
 
 ## 2. Progressive Disclosure Index
 
-Load **only** the files relevant to your task:
+Load only the modules relevant to the task. Start with [knowledge-map.md](./references/knowledge-map.md) when a task spans domains or the correct reference is unclear.
 
-### Domain References
+### Core Engineering Knowledge
+- **Architecture styles, design principles, patterns**: [references/architecture-and-design.md](./references/architecture-and-design.md)
+- **Distributed systems, consistency, consensus, messaging**: [references/distributed-systems.md](./references/distributed-systems.md)
+- **Requirements, capacity, scalability, availability, system design**: [references/system-design-scalability.md](./references/system-design-scalability.md)
+- **Databases, transactions, indexes, caching, sharding**: [references/data-storage-engineering.md](./references/data-storage-engineering.md)
+- **API contracts, backend reliability, identity, multi-tenancy**: [references/backend-api-engineering.md](./references/backend-api-engineering.md)
+- **Concurrency, performance profiling, benchmarking, load testing**: [references/concurrency-performance.md](./references/concurrency-performance.md)
+- **Observability, SLOs, incidents, deployment, disaster recovery**: [references/observability-operations.md](./references/observability-operations.md)
+- **Formal engineering standards and conformance mapping**: [references/engineering-standards.md](./references/engineering-standards.md)
 - **Languages, APIs, Backend/Frontend, Distributed Systems**: [references/software-engineering.md](./references/software-engineering.md)
-- **LLM Apps, Agents, RAG, MCP (`2026-07-28`), Evals, AI Security**: [references/ai-and-ml.md](./references/ai-and-ml.md)
-- **CUDA, vLLM, SGLang, TensorRT-LLM, Triton, Disaggregated Serving, GPU K8s**: [references/ai-infrastructure.md](./references/ai-infrastructure.md)
+- **LLM Apps, Agents, RAG, MCP, Evals, AI Security**: [references/ai-and-ml.md](./references/ai-and-ml.md)
+- **CUDA, vLLM, SGLang, TensorRT-LLM, Triton, GPU systems**: [references/ai-infrastructure.md](./references/ai-infrastructure.md)
 - **Linux, Docker, Kubernetes, CI/CD, IaC, Observability, Incident Response**: [references/infrastructure-and-ops.md](./references/infrastructure-and-ops.md)
-- **OWASP Top 10:2025, LLM Top 10 (2026), Auth, Secrets, SLSA v1.2, NIST, ISO**: [references/security.md](./references/security.md)
+- **Application security, auth, secrets, supply chain**: [references/security.md](./references/security.md)
 
 ### Governance References
-- **Tool Selection & 6-Step Verification Gate**: [references/tool-selection.md](./references/tool-selection.md)
+- **Tool Selection & Verification Gate**: [references/tool-selection.md](./references/tool-selection.md)
 - **Evidence Classification & Citation Schema**: [references/evidence-protocol.md](./references/evidence-protocol.md)
-- **15-Point Production Gates & 7-Stage Status Ladder**: [references/production-gates.md](./references/production-gates.md)
+- **Production Gates & Status Ladder**: [references/production-gates.md](./references/production-gates.md)
 - **Live Agent Evaluation Protocol**: [../../docs/LIVE_EVALUATION_PROTOCOL.md](../../docs/LIVE_EVALUATION_PROTOCOL.md)
 
 ### Reusable Templates & Checklists
 - Research report: [assets/templates/research-report.md](./assets/templates/research-report.md)
+- Technology comparison: [assets/templates/technology-comparison.md](./assets/templates/technology-comparison.md)
+- System design specification: [assets/templates/system-design-spec.md](./assets/templates/system-design-spec.md)
 - Architecture Decision Record (ADR): [assets/templates/adr-template.md](./assets/templates/adr-template.md)
 - Debugging Root Cause Analysis (RCA): [assets/templates/debugging-rca.md](./assets/templates/debugging-rca.md)
-- Optimization benchmark report: [assets/templates/optimization-benchmark.md](./assets/templates/optimization-benchmark.md)
+- Optimization benchmark: [assets/templates/optimization-benchmark.md](./assets/templates/optimization-benchmark.md)
 - Evaluation report: [assets/templates/evaluation-report.md](./assets/templates/evaluation-report.md)
-- High-risk execution approval request: [assets/templates/execution-approval.md](./assets/templates/execution-approval.md)
+- High-risk execution approval: [assets/templates/execution-approval.md](./assets/templates/execution-approval.md)
 - Production readiness checklist: [assets/checklists/production-readiness.md](./assets/checklists/production-readiness.md)
 - Security review checklist: [assets/checklists/security-review.md](./assets/checklists/security-review.md)
 
 ### Executable Automation Scripts (Python 3.10+ Stdlib Only)
-- Inspect an unfamiliar repository: `scripts/repo_analyzer.py` ([source](./scripts/repo_analyzer.py))
-- Scan for hardcoded secrets, unsafe CI, risky shell patterns: `scripts/security_scan.py` ([source](./scripts/security_scan.py))
-- Evaluate automated production readiness gates: `scripts/readiness_gate.py` ([source](./scripts/readiness_gate.py))
-- Validate skill frontmatter, caps, links, JSON, CI YAML: `scripts/validate_skill.py` ([source](./scripts/validate_skill.py))
-- Install/uninstall across workspace, global, or plugin scopes: `scripts/install.py` ([source](./scripts/install.py))
+- Repository analyzer: [scripts/repo_analyzer.py](./scripts/repo_analyzer.py)
+- Security scanner: [scripts/security_scan.py](./scripts/security_scan.py)
+- Readiness gate: [scripts/readiness_gate.py](./scripts/readiness_gate.py)
+- Skill validator: [scripts/validate_skill.py](./scripts/validate_skill.py)
+- Installer: [scripts/install.py](./scripts/install.py)
 
-On Windows PowerShell use `py`; on macOS/Linux use `python3`.
+On Windows PowerShell use py; on macOS/Linux use python3.
 
 ## 3. Tool & Research Verification Gate
 
