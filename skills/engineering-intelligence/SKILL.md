@@ -56,7 +56,7 @@ Load **only** the files relevant to your task:
 - **Tool Selection & 6-Step Verification Gate**: [references/tool-selection.md](./references/tool-selection.md)
 - **Evidence Classification & Citation Schema**: [references/evidence-protocol.md](./references/evidence-protocol.md)
 - **15-Point Production Gates & 7-Stage Status Ladder**: [references/production-gates.md](./references/production-gates.md)
-- **Live Agent Evaluation Protocol**: [../../../docs/LIVE_EVALUATION_PROTOCOL.md](../../../docs/LIVE_EVALUATION_PROTOCOL.md)
+- **Live Agent Evaluation Protocol**: [../../docs/LIVE_EVALUATION_PROTOCOL.md](../../docs/LIVE_EVALUATION_PROTOCOL.md)
 
 ### Reusable Templates & Checklists
 - Research report: [assets/templates/research-report.md](./assets/templates/research-report.md)
@@ -118,7 +118,7 @@ Always report the exact verified stage from the 7-stage status ladder—never co
 
 ## 6. Evaluation Honesty
 
-- Deterministic repository checks do not prove live-agent quality. Use [the live evaluation protocol](../../../docs/LIVE_EVALUATION_PROTOCOL.md) for model/agent behavior.
+- Deterministic repository checks do not prove live-agent quality. Use [the live evaluation protocol](../../docs/LIVE_EVALUATION_PROTOCOL.md) for model/agent behavior.
 - Report what was actually run, including skipped and blocked checks. Never imply a live model evaluation occurred when only static or deterministic checks ran.
 - Treat model-based graders as fallible; do not use them as the sole gate for security, privacy, authorization, or other high-impact decisions.
 
