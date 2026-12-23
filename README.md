@@ -18,7 +18,7 @@ flowchart TD
     S --> T["3. Select Template / Checklist"]
     S --> X["4. Run Stdlib Scripts"]
     W --> W1["Research · Architecture · Development · Debugging<br/>Execution · Optimization · AI Systems · Evaluation"]
-    R --> R1["Software · AI/ML · AI Infra<br/>Ops · Security · Tools · Evidence · Gates"]
+    R --> R1["Architecture · Distributed Systems · Data<br/>Backend · Performance · AI · Ops · Security · Standards"]
 ```
 
 Only the files needed for the active task are loaded into context, preserving the Antigravity 24 KB per-file cap and 20,000-token customization budgets.
