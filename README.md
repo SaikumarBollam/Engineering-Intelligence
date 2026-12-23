@@ -1,6 +1,6 @@
 # Engineering Intelligence
 
-A reusable, evidence-backed, progressive-disclosure **Agent Skill** and **Antigravity Plugin** for researching, architecting, developing, debugging, safely executing, and optimizing real-world software and AI systems.
+A reusable, evidence-backed, progressive-disclosure **Agent Skill** and **Antigravity Plugin** for researching, architecting, developing, debugging, evaluating, safely executing, and optimizing real-world software and AI systems.
 
 - **Version:** `1.0.0` ([CHANGELOG.md](./CHANGELOG.md))
 - **Research Baseline:** `2026-12-20` ([docs/RESEARCH_BASELINE.md](./docs/RESEARCH_BASELINE.md))
@@ -13,17 +13,17 @@ A reusable, evidence-backed, progressive-disclosure **Agent Skill** and **Antigr
 ```mermaid
 flowchart TD
     U["Engineering Task"] --> S["skills/engineering-intelligence/SKILL.md"]
-    S --> W["1. Select Workflow (6 Modes)"]
+    S --> W["1. Select Workflow (8 Modes)"]
     S --> R["2. Load Relevant References Only"]
     S --> T["3. Select Template / Checklist"]
     S --> X["4. Run Stdlib Scripts"]
-    W --> W1["Research · Architecture · Development<br/>Debugging · Execution · Optimization"]
+    W --> W1["Research · Architecture · Development · Debugging<br/>Execution · Optimization · AI Systems · Evaluation"]
     R --> R1["Software · AI/ML · AI Infra<br/>Ops · Security · Tools · Evidence · Gates"]
 ```
 
 Only the files needed for the active task are loaded into context, preserving the Antigravity 24 KB per-file cap and 20,000-token customization budgets.
 
-## Six Operating Modes
+## Eight Operating Modes
 
 | Mode | Purpose | Workflow |
 | :--- | :--- | :--- |
@@ -33,6 +33,8 @@ Only the files needed for the active task are loaded into context, preserving th
 | **Debugging** | Reproduction, competing hypotheses, minimal fix, regression test, RCA | [debugging-intelligence.md](./skills/engineering-intelligence/workflows/debugging-intelligence.md) |
 | **Execution** | Risk-tiered commands, secret redaction, Tier 3 approval gates, verification | [execution-intelligence.md](./skills/engineering-intelligence/workflows/execution-intelligence.md) |
 | **Optimization** | Baseline profiling, isolated tuning, before/after benchmarks | [optimization-intelligence.md](./skills/engineering-intelligence/workflows/optimization-intelligence.md) |
+| **AI Systems** | LLM serving, RAG/agent systems, GPU workloads, inference reliability and performance | [ai-systems-intelligence.md](./skills/engineering-intelligence/workflows/ai-systems-intelligence.md) |
+| **Evaluation** | Test strategy, agent/model evaluation, regression, quality and release decisions | [evaluation-intelligence.md](./skills/engineering-intelligence/workflows/evaluation-intelligence.md) |
 
 ## Repository Layout
 
@@ -45,17 +47,19 @@ Only the files needed for the active task are loaded into context, preserving th
 ├── rules/AGENTS.md                             # Plugin-scoped engineering rules
 ├── docs/
 │   ├── INSTALLATION.md                         # All installation scopes & verification
-│   └── RESEARCH_BASELINE.md                    # Dec 20, 2026 standards & tech matrix
+│   ├── RESEARCH_BASELINE.md                    # Point-in-time standards & tech matrix
+│   └── LIVE_EVALUATION_PROTOCOL.md              # Separate live-agent evaluation method
 ├── evals/
-│   ├── README.md                               # Eval methodology & 10-dimension rubric
+│   ├── README.md                               # Deterministic evals & live-evaluation boundary
 │   ├── scenarios.json                          # 12 structured evaluation scenarios
 │   └── run_evals.py                            # 7-suite deterministic test runner
 └── skills/engineering-intelligence/            # Canonical Open Agent Skill
     ├── SKILL.md                                # Orchestrator & progressive disclosure index
-    ├── workflows/                              # 6 operating mode runbooks
+    ├── workflows/                              # 8 operating mode runbooks
     ├── references/                             # 8 modular domain & governance guides
     ├── assets/templates/                       # 5 structured deliverable templates
     ├── assets/checklists/                      # Production readiness & security checklists
+    ├── assets/templates/evaluation-report.md  # Reproducible evaluation report
     └── scripts/                                # 5 stdlib-only Python CLI utilities
 ```
 

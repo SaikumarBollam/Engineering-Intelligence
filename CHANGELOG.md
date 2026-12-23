@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **AI Systems workflow** covering workload characterization, inference-path analysis, reproducible GPU/LLM benchmarks, bottleneck diagnosis, distributed failure behavior, and AI-specific security.
+- **Evaluation workflow** separating deterministic, integration, end-to-end, model-assisted, human, and production-monitoring evaluation layers.
+- **Live Agent Evaluation Protocol** with version pinning, adversarial task coverage, scoring rubric, result states, and limitations.
+- **Evaluation report template** for reproducible results, acceptance criteria, failures, uncertainty, and release decisions.
+- Expanded the orchestrator and README from six to eight operating modes; added explicit guidance that deterministic tests do not establish live-agent quality.
+
 ## [1.0.0] - 2026-12-20
 
 ### Added

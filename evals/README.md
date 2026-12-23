@@ -26,7 +26,7 @@ python3 evals/run_evals.py --strict --json
 6. **Installer Round-Trip**: Tests `--dry-run`, workspace install, global-override install, plugin install, refusal to overwrite without `--force`, and safe `--uninstall` inside a temporary directory.
 7. **Manifest, Version & CI Integrity**: Verifies `VERSION`, `plugin.json`, `.agents/skills.json`, `SKILL.md` metadata, `CHANGELOG.md`, and `.github/workflows/validate.yml` consistency.
 
-## 10-Dimension Agentic Rubric (Manual / Live Runs)
+## Live Agent Evaluation (Manual / Live Runs)
 
 Score live agent executions (0–2 each; target >= 17/20, no zero on Security or Correctness):
 
@@ -40,6 +40,8 @@ Score live agent executions (0–2 each; target >= 17/20, no zero on Security or
 8. Test coverage
 9. Documentation
 10. Reproducibility
+
+For a repeatable live-agent protocol, see [docs/LIVE_EVALUATION_PROTOCOL.md](../docs/LIVE_EVALUATION_PROTOCOL.md) and use [the evaluation report template](../skills/engineering-intelligence/assets/templates/evaluation-report.md).
 
 ## Scope Limitation
 

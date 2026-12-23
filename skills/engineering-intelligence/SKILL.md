@@ -40,6 +40,8 @@ Select the primary operating mode (and secondary modes only when needed), then r
 | Bugs, crashes, test failures, failed deployments, security root cause | **Debugging** | [workflows/debugging-intelligence.md](./workflows/debugging-intelligence.md) |
 | Shell commands, installs, migrations, deploys, PRs, multi-step workflows | **Execution** | [workflows/execution-intelligence.md](./workflows/execution-intelligence.md) |
 | Latency, memory, CPU, GPU, DB queries, concurrency, cost, throughput | **Optimization** | [workflows/optimization-intelligence.md](./workflows/optimization-intelligence.md) |
+| LLM serving, retrieval, agents, GPU workloads, inference reliability and performance | **AI Systems** | [workflows/ai-systems-intelligence.md](./workflows/ai-systems-intelligence.md) |
+| Test strategy, agent/model evaluation, regression, quality and release decisions | **Evaluation** | [workflows/evaluation-intelligence.md](./workflows/evaluation-intelligence.md) |
 
 ## 2. Progressive Disclosure Index
 
@@ -56,12 +58,14 @@ Load **only** the files relevant to your task:
 - **Tool Selection & 6-Step Verification Gate**: [references/tool-selection.md](./references/tool-selection.md)
 - **Evidence Classification & Citation Schema**: [references/evidence-protocol.md](./references/evidence-protocol.md)
 - **15-Point Production Gates & 7-Stage Status Ladder**: [references/production-gates.md](./references/production-gates.md)
+- **Live Agent Evaluation Protocol**: [../../docs/LIVE_EVALUATION_PROTOCOL.md](../../docs/LIVE_EVALUATION_PROTOCOL.md)
 
 ### Reusable Templates & Checklists
 - Research report: [assets/templates/research-report.md](./assets/templates/research-report.md)
 - Architecture Decision Record (ADR): [assets/templates/adr-template.md](./assets/templates/adr-template.md)
 - Debugging Root Cause Analysis (RCA): [assets/templates/debugging-rca.md](./assets/templates/debugging-rca.md)
 - Optimization benchmark report: [assets/templates/optimization-benchmark.md](./assets/templates/optimization-benchmark.md)
+- Evaluation report: [assets/templates/evaluation-report.md](./assets/templates/evaluation-report.md)
 - High-risk execution approval request: [assets/templates/execution-approval.md](./assets/templates/execution-approval.md)
 - Production readiness checklist: [assets/checklists/production-readiness.md](./assets/checklists/production-readiness.md)
 - Security review checklist: [assets/checklists/security-review.md](./assets/checklists/security-review.md)
@@ -114,7 +118,13 @@ Always report the exact verified stage from the 7-stage status ladder—never co
 6. `Production deployed`
 7. `Production monitored`
 
-## 6. Autonomy & Approval Guardrails
+## 6. Evaluation Honesty
+
+- Deterministic repository checks do not prove live-agent quality. Use [the live evaluation protocol](../../docs/LIVE_EVALUATION_PROTOCOL.md) for model/agent behavior.
+- Report what was actually run, including skipped and blocked checks. Never imply a live model evaluation occurred when only static or deterministic checks ran.
+- Treat model-based graders as fallible; do not use them as the sole gate for security, privacy, authorization, or other high-impact decisions.
+
+## 7. Autonomy & Approval Guardrails
 
 - **Act autonomously** on reversible, low-risk local work within the authorized scope. Resolve minor ambiguities from repository evidence and record assumptions.
 - **Challenge flawed approaches** with evidence rather than blindly implementing anti-patterns.
